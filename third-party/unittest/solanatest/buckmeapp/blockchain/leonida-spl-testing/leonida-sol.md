@@ -3,6 +3,10 @@
 
 <div align="center">
 
+<img src="assets/logo.svg" alt="DacityCoin logo" width="180"/>
+
+<br/><br/>
+
 <img src="assets/banner.svg" alt="DacityCoin — The First Token of Leonida" width="100%"/>
 
 <br/>
@@ -221,6 +225,12 @@ Buckme is the wallet, terminal and brokerage of Leonida — pre-installed, alway
 Buckme is also listed as a browser extension on the Chrome Web Store:
 
 **[View Buckme on the Chrome Web Store](https://chromewebstore.google.com/detail/buckme/lajpoojkchgpmlncofbhjhchklmblmcn)**
+
+<div align="center">
+
+<img src="assets/buckme.svg" alt="Buckme Chrome extension" width="100%"/>
+
+</div>
 
 | Buckme feature | Description |
 |---|---|
