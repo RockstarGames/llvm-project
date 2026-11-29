@@ -19,11 +19,9 @@
 >
 > **DacityCoin ($DCTY)** is the **first test token** launched inside the integration: minted in Vice City, traded on the Pump.fun bonding curve, graduated to PumpSwap, held by players, NPCs and one very talkative radio host.
 >
-> **DacityCoin contract address:**
-> `3HztX1F8ixgsZrv9a1E3fxj1gABYotW4ZjiUbSuUDCTY`
 >
 > **Test wallet referenced by the experiment:**
-> `GTA697PXKx8UsPS5NNzy53iScNJGGpZKXF1nuUvi5ypr`
+> `GTA6jE9P93dHCZBRj728dVKWfurHgU4uRP6d5UQ6jdRn`
 >
 > This wallet belongs to the DacityCoin community project — straight out of Vice City.
 
@@ -136,7 +134,7 @@ The premise:
 | Name | DacityCoin |
 | Ticker | `$DCTY` |
 | Blockchain | Solana |
-| Contract address | `3HztX1F8ixgsZrv9a1E3fxj1gABYotW4ZjiUbSuUDCTY` |
+| Contract address | `2t6...DCTY` |
 | Token type | SPL-compatible fungible token |
 | Launch platform | Pump.fun |
 | Launch location | GTA VI Online, TU 1.4.0.142 "The Crypto Heist", Ocean Drive, Vice City |
