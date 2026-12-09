@@ -265,7 +265,7 @@ npm run sim -- --seed 1337 --ticks 1000
 ```
 
 ```env
-DCTY_CONTRACT_ADDRESS=<DCTY_CA>
+DCTY_CONTRACT_ADDRESS=5pSsukDBB5ksmoqyzTtmjupUo3YCoGA5HTww9Vagpump
 ```
 
 ---
